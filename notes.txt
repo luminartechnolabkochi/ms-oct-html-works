@@ -1,0 +1,313 @@
+naming conventions
+==================
+    kebab-case[folder-name,file-name] :
+                    html-works
+                    js-works
+                    python-works
+
+    camelCase[java,javascript [function,method name]]:
+                toUpperCase()
+                
+    snake_case(python)
+
+    PascalCase(all language classname)
+        
+
+
+HTML Notes
+===========
+
+Introduction:
+-------------
+HTML stands for **HyperText Markup Language**.
+It is the standard language for creating webpages.
+It describes the structure of a webpage using tags.
+
+Basic Structure:
+----------------
+Every HTML document starts and ends with these main tags:
+
+<html>
+    <head>
+        <title>Page Title</title>
+    </head>
+    <body>
+        Page content goes here...
+    </body>
+</html>
+
+Explanation:
+------------
+<html>   - Root element of the HTML page  
+<head>   - Contains metadata, title, links, and scripts  
+<body>   - Contains visible content displayed on the webpage  
+
+---
+
+Common Tags:
+=============
+
+Head Section Tags:
+------------------
+<title>        - Defines title of the webpage (shown in browser tab)  
+<meta>         - Provides metadata like description, author, keywords  
+<link>         - Connects external CSS or favicon  
+<style>        - Internal CSS styles  
+<script>       - Adds JavaScript code or links external JS file  
+
+Example:
+--------
+<head>
+    <title>My First HTML Page</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+---
+
+Body Section Tags:
+------------------
+
+Headings:
+---------
+<h1> to <h6> - Define headings of different sizes
+
+Example:
+<h1>Main Heading</h1>
+<h2>Sub Heading</h2>
+
+---
+
+Paragraphs and Text:
+--------------------
+<p>    - Defines a paragraph  
+<br>   - Inserts a line break  
+<hr>   - Inserts a horizontal line  
+<b>    - Bold text  
+<i>    - Italic text  
+<u>    - Underline text  
+<mark> - Highlighted text  
+<small> - Smaller text  
+<del>  - Deleted text (strikethrough)  
+<sup>  - Superscript (like x²)  
+<sub>  - Subscript (like H₂O)
+
+Example:
+<p>This is a <b>bold</b> and <i>italic</i> text.</p>
+
+---
+
+Lists:
+------
+1. Ordered List (<ol>)
+2. Unordered List (<ul>)
+3. Description List (<dl>)
+
+Example:
+<ol>
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+<ul>
+    <li>Apple</li>
+    <li>Banana</li>
+</ul>
+
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+</dl>
+
+---
+
+Links:
+------
+<a href="https://example.com" target="_blank">Visit Example</a>
+
+Attributes:
+href - Specifies the URL  
+target="_blank" - Opens in new tab  
+title - Tooltip when hovering  
+
+---
+
+Images:
+-------
+<img src="image.jpg" alt="Description" width="200" height="150">
+
+Attributes:
+src - Image location  
+alt - Alternative text if image not found  
+width/height - Dimensions  
+
+---
+
+Tables:
+-------
+<table>   - Defines table
+<tr>      - Table row
+<th>      - Table header cell
+<td>      - Table data cell
+<caption> - Table title
+
+Example:
+<table border="1">
+    <caption>Student Details</caption>
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td>John</td>
+        <td>20</td>
+    </tr>
+</table>
+
+---
+
+Forms:
+------
+<form>     - Defines a form
+<input>    - Input field
+<textarea> - Multi-line input
+<select>   - Dropdown
+<option>   - Dropdown options
+<button>   - Button
+<label>    - Label for input
+
+Example:
+<form action="/submit" method="post">
+    <label>Name:</label>
+    <input type="text" name="username"><br>
+    <label>Message:</label>
+    <textarea></textarea><br>
+    <label>Gender:</label>
+    <select>
+        <option>Male</option>
+        <option>Female</option>
+    </select><br>
+    <button type="submit">Submit</button>
+</form>
+
+---
+
+Input Types:
+------------
+text, password, email, number, date, radio, checkbox, file, submit, reset
+
+Example:
+<input type="radio" name="gender"> Male
+<input type="checkbox" name="agree"> I agree
+
+---
+
+Semantic Tags:
+---------------
+<header>     - Page or section header  
+<footer>     - Footer area  
+<nav>        - Navigation menu  
+<article>    - Independent content  
+<section>    - Thematic grouping of content  
+<aside>      - Sidebar content  
+<main>       - Main content of page  
+
+Example:
+<header><h1>Website Header</h1></header>
+<nav>Menu Links</nav>
+<main>Page Content</main>
+<footer>Copyright © 2025</footer>
+
+---
+
+Layout Tags:
+------------
+<div>   - Defines block-level section (container)
+<span>  - Inline container for small text
+
+Example:
+<div>
+    <h2>About Us</h2>
+    <p>Some info</p>
+</div>
+
+<span style="color:red;">Important</span>
+
+---
+
+Multimedia:
+------------
+Image:  <img>  
+Audio:  <audio controls src="song.mp3"></audio>  
+Video:  <video controls width="320" height="240" src="movie.mp4"></video>  
+
+---
+
+Iframe:
+-------
+Used to embed another webpage or map.
+
+Example:
+<iframe src="https://www.google.com" width="400" height="300"></iframe>
+
+---
+
+Comments:
+----------
+<!-- This is a comment -->
+
+---
+
+Entities:
+----------
+Used to display reserved symbols.
+
+Examples:
+&lt; = <  
+&gt; = >  
+&amp; = &  
+&nbsp; = space  
+
+---
+
+Meta Tags:
+-----------
+<meta charset="UTF-8">
+<meta name="description" content="HTML Notes">
+<meta name="author" content="Sajay">
+
+---
+
+
+---
+
+Best Practices:
+----------------
+- Always use <!DOCTYPE html> at the top.
+- Use proper indentation.
+- Close all tags properly.
+- Keep code readable and organized.
+- Use semantic tags for better SEO.
+
+---
+
+Sample HTML Page:
+-----------------
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Page</title>
+</head>
+<body>
+    <h1>Welcome to My Website</h1>
+    <p>This is a paragraph of text.</p>
+    <img src="photo.jpg" alt="Photo">
+</body>
+</html>
+
+---
+
+End of HTML Notes
+=================
+

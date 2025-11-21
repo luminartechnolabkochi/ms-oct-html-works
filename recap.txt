@@ -1,0 +1,41 @@
+
+html
+head
+meta
+title
+body
+
+u
+hr
+div
+
+h => heading tag
+a[href] => hyperlink
+img [src,alt]=> image display
+
+input type[text,date,email,number,radio,checkbox,button,password,file]
+label => display an uneditable text
+p => paragraph tag
+
+
+form
+button
+iframe
+
+
+table => tr,td,th
+ol => li
+ul > li
+
+sub => h20
+sup=>ec2
+del => strike
+
+strong => bold
+
+select > option
+
+texarea
+
+
+
